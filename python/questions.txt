@@ -1,0 +1,3 @@
+What is the capital of France?|Paris|London|Berlin|Rome|Paris
+Which planet is known as the Red Planet?|Earth|Mars|Venus|Jupiter|Mars
+Who developed Python?|Dennis Ritchie|James Gosling|Guido van Rossum|Ken Thompson|Guido van Rossum

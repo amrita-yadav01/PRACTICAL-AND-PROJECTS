@@ -1,0 +1,15 @@
+
+student=[12,78,89]
+print(student)
+student.append(8)
+print(student)
+student.append(8)
+print(student)
+student.sort(reverse=True)
+print(student)
+student.insert(1, 45)
+print(student)
+student.pop(2)
+print(student)
+student.remove(89)
+print(student)

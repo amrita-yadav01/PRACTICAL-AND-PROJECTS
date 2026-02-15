@@ -1,0 +1,33 @@
+.conatiner{
+    height:700px;
+    margin:0;
+    background-color: yellow;
+    border:1px solid rgb(236, 17, 17);
+    display: grid;
+    /* grid-template-rows: 30px 150px 400px 30px;
+    grid-template-columns: 400px; */
+    grid-template-columns: repeat(8, 1fr);
+    grid-template-rows: 250px 600px 150px;
+
+    grid-template-areas:
+    "hd hd hd hd hd hd hd hd"
+    "sd sd sd main main main main main"
+    "ft ft ft ft ft ft ft ft";
+     
+}
+.box{
+    border:1px solid black;
+    background-color: aqua;
+}
+#header{
+    grid-area: hd;
+}
+#sidebar{
+    grid-area : sd;
+}
+#content{
+    grid-area : main;
+}
+#footer{
+    grid-area: ft;
+}

@@ -1,0 +1,15 @@
+body{
+    background-image: url(download.jpg);
+}
+h1{
+    background :linear-gradient(to right, lightblue,lightpink) ;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family:"Press Start 2P" ;
+
+}
+p{
+    background: linear-gradient(to left,black,pink);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}

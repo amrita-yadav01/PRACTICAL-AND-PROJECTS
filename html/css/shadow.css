@@ -1,0 +1,66 @@
+h1{
+   text-shadow: 5px 5px 5px red ,0px -5px 5px;
+   box-shadow: 5px 5px 5px black; 
+}
+/* Types of Shadow in HTML & CSS
+
+Shadows are applied using CSS, not HTML itself. There are three commonly used shadow types.
+
+1️⃣ Box Shadow (box-shadow)
+
+Used to add shadow to elements like div, button, image, card.
+
+Syntax
+box-shadow: horizontal vertical blur spread color;
+
+Example
+div {
+    box-shadow: 4px 4px 10px gray;
+}
+
+
+✅ Used for layouts, cards, containers
+✅ Most common shadow type
+
+2️⃣ Text Shadow (text-shadow)
+
+Used to add shadow to text only.
+
+Syntax
+text-shadow: horizontal vertical blur color;
+
+Example
+h1 {
+    text-shadow: 2px 2px 5px black;
+}
+
+
+✅ Used for headings, titles, effects
+❌ Cannot be used on boxes
+
+3️⃣ Drop Shadow (filter: drop-shadow)
+
+Used mainly for images and transparent elements.
+
+Example
+img {
+    filter: drop-shadow(4px 4px 6px black);
+}
+
+
+✅ Works with transparent PNG/SVG
+✅ Shadow follows image shape
+❌ Less commonly used in exams
+
+Quick Comparison
+Shadow Type	Used For	Property
+Box Shadow	Elements/boxes	box-shadow
+Text Shadow	Text	text-shadow
+Drop Shadow	Images	filter: drop-shadow()
+Easy memory trick
+
+Box → box-shadow
+
+Text → text-shadow
+
+Image → drop-shadow */

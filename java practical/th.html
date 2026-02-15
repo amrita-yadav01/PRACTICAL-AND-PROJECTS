@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Fade Up Animation – Hackathon UI</title>
+
+<style>
+/* ---------- GLOBAL ---------- */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #0B1220;
+  color: #E5E7EB;
+  padding: 40px;
+}
+
+/* ---------- FADE UP ANIMATION ---------- */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-up {
+  opacity: 0;
+  animation: fadeUp 0.6s ease forwards;
+}
+
+/* ---------- CARD UI ---------- */
+.card {
+  background: #111827;
+  border-radius: 18px;
+  padding: 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 0 30px rgba(139, 92, 246, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 40px rgba(139, 92, 246, 0.25);
+}
+
+/* ---------- BUTTON ---------- */
+.btn {
+  background: linear-gradient(90deg, #8B5CF6, #22D3EE);
+  border: none;
+  border-radius: 30px;
+  padding: 12px 30px;
+  color: #0B1220;
+  font-size: 15px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+/* ---------- STAGGER EFFECT ---------- */
+.delay-1 { animation-delay: 0.1s; }
+.delay-2 { animation-delay: 0.2s; }
+.delay-3 { animation-delay: 0.3s; }
+</style>
+</head>
+
+<body>
+
+<h1 class="fade-up delay-1">Hello 👋 Welcome to FocusFlow</h1>
+<p class="fade-up delay-2">Plan smarter. Study better.</p>
+
+<div class="card fade-up delay-2">
+  <h3>📊 Study Load</h3>
+  <p>Understand your weekly effort distribution.</p>
+</div>
+
+<div class="card fade-up delay-3">
+  <h3>📅 Weekly Timetable</h3>
+  <p>Auto-generated schedule based on your profile.</p>
+  <button class="btn">Generate Timetable</button>
+</div>
+
+</body>
+</html>

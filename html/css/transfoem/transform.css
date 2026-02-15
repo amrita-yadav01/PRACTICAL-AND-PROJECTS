@@ -1,0 +1,95 @@
+.mydiv {
+    background-color: aqua;
+    transform: rotate3d(1, 1, 1, 45deg) scale(1, 3);
+    transform: translate(50px) rotate(30deg) scale(1.2);
+}
+/* What are Transforms in CSS?
+
+CSS transforms are used to move, rotate, scale, or skew HTML elements without affecting the layout of other elements.
+
+👉 They change how an element looks, not the space it occupies.
+CSS Transform Property
+transform: value;
+Main Types of CSS Transforms
+1. Translate (Move)
+Moves an element.
+transform: translate(50px, 20px);
+50px → right
+20px → down
+Other options:
+translateX(50px);
+translateY(20px);
+2. Scale (Resize)
+Changes the size of an element.
+transform: scale(1.5);
+1 → original size
+
+>1 → bigger
+
+<1 → smaller
+
+scaleX(2);
+scaleY(0.5);
+
+3. Rotate
+
+Rotates an element.
+
+transform: rotate(45deg);
+
+
+Positive → clockwise
+
+Negative → anticlockwise
+
+4. Skew (Tilt)
+
+Tilts an element.
+
+transform: skew(20deg, 10deg);
+
+
+Or:
+
+skewX(20deg);
+skewY(10deg);
+
+2D vs 3D Transforms
+2D Transforms
+
+translate
+
+scale
+
+rotate
+
+skew
+
+3D Transforms
+transform: rotateX(45deg);
+transform: rotateY(45deg);
+transform: rotateZ(45deg);
+
+
+Add perspective:
+
+perspective: 1000px;
+
+Multiple Transforms Together
+transform: translate(50px) rotate(30deg) scale(1.2);
+
+
+⚠️ Order matters!
+
+Example
+.box {
+  width: 100px;
+  height: 100px;
+  background: blue;
+  transform: rotate(30deg);
+}
+One-line Exam Definition
+CSS transforms allow elements to be moved, rotated, scaled, or skewed using the transform property without affecting the page layout.
+Bonus Tip ✨
+Transforms work great with transitions & animations:
+transition: transform 0.5s; */

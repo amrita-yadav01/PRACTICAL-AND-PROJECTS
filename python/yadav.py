@@ -1,0 +1,5 @@
+store = tuple(input("enter the values seprated by space:").split())
+print("tuple:",store)
+print(store.index(1))
+print(store.index(3))
+print(store)

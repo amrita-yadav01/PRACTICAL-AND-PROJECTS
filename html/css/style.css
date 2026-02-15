@@ -1,0 +1,11 @@
+ /* Written in a separate .css file and linked to HTML using <link>. */
+/* unique identifier with "id" */
+#p1{
+    background-color: pink;
+}
+.p2{
+    background-color: aqua;
+}
+#p3{
+    background-color: pink;
+}

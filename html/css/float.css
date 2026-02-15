@@ -1,0 +1,9 @@
+img{
+
+    float: left;
+
+}
+/* to clewar the float */
+/* img{
+    clear: both;
+} */

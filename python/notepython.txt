@@ -1,0 +1,30 @@
+type conversion
+there are two types of type conversion in python
+1:coercion type(intepreter do automatically)
+2:type casting(manually)
+in type casting
+ex:::
+a=("2")
+b=4.25
+as we can see the cvalue of (a) is a string value and value of (b) is float value
+python dont allow uss to sum sting value to the float value we have to convert the string value into integer value
+a=int("2")
+b=4.25
+print(a+b)
+out will be shown
+****************************************************************************************************************************************
+\n is used to have sentence in down
+\t is used to add space between two sentence
+len(str) is used to calculate the length of the sentence
+*****************************************************************************************************************************************************************
+
+
+INDEXING
+APNA--COLL E G   E
+0123456789 10 11 12
+STR="HELLO"
+CH=STR[4]
+
+*************************************************************************************************************************************************************
+
+

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            table & registration form
+        </title>
+    </head>
+    <body bgcolor="#dce2ff">
+        <h1 align="centre">HTML Tables & Form Example</h1>
+        <h2> i)Simple Table </h2>
+        <table border="2">
+            <tr bgcolor="#fbdcff">
+                <th>Name</th>
+                <th>course</th>
+                <th>city</th>
+            </tr>
+            <tr>
+                <th>amrita</th>
+                <th>computer science</th>
+                <th>mumbai</th>
+            </tr>
+
+            <tr>
+                <th>sapna</th>
+                <th>bcom</th>
+                <th>pune</th>
+            </tr>
+        </table>
+        <h2> ii) table using rowspan</h2>
+        <table border="2">
+            <tr>
+                <th rowspan="3" bgcolor="#fbdcff">Subjects</th>
+            </tr>
+            <tr>
+                <td>maths</td>
+            </tr>
+            <tr>
+                <td>computer science</td>
+            </tr>
+        </table>
+        <h2> iii)table using colspan</h2>
+        <table border="2">
+            <tr>
+                <th colspan="3" bgcolor="#fbdcff">student Information</th>
+            </tr>
+            <tr>
+                <th>name</th>
+                <th>sgpa</th>
+                <th>grade</th>
+            </tr>
+            <tr>
+                <th>amruta</th>
+                <th>9.60</th>
+                <th>O</th>
+            </tr>
+            <tr>
+                <th>neelam</th>
+                <th>9.23</th>
+                <th>O</th>
+            </tr>
+            <tr>
+                <th>ritu</th>
+                <th>9.73</th>
+                <th>O</th>
+            </tr>
+        </table>
+        <h2>iv)HTML Form</h2>
+        <table border="2">
+            <tr colspan="2">
+                <th bgcolor="#fbdcff" align="center"> registration form </th>
+            </tr>
+            <tr>
+                <td>Name : </td>
+                <td> <input type="text" name="name"></td>
+            </tr>
+            <tr>
+                <td>
+                    Email :
+                </td>
+                <td>
+                    <input type="email" name="email">
+                </td>
+            </tr>
+            <tr>
+                <td>Gender : </td>
+                <td><input type="radio"name="gender" value="gender">male
+                <input type="radio"name="gender" value="gender">female  
+                </td>
+            </tr>
+            <tr> 
+                <td>courses </td>
+                <td><select name="courses">
+                    <option>--search--</option>
+                    <option>bsc cs</option>
+                    <option> bba</option>
+                    <option>btech</option>
+                </select></td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="submit">
+                </td>
+            </tr>
+        </table>
+    </body>
+</html>

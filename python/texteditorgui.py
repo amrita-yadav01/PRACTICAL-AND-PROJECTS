@@ -1,0 +1,13 @@
+from tkinter import *
+root=Tk()
+root.geometry("800x500")
+root.title("text editor")
+f1=Frame(root,bg="grey")
+f1.pack(fill="y",side='left')
+label=Label(f1,text="pycharm",font="bold",relief=SUNKEN,borderwidth=8)
+label.pack(pady=50)
+f2=Frame(root,bg="grey")
+f2.pack(fill="x")
+label2=Label(f2,text="next side",font="bold",relief=SUNKEN,borderwidth=8)
+label2.pack(padx=50)
+root.mainloop()

@@ -1,0 +1,56 @@
+.conatiner{
+    height:400px;
+    width:400px;
+    border:1px solid black;
+    background-color: rgb(73, 226, 43);
+    display:flex;
+    flex-direction: column;
+    flex-direction: row;
+    flex-direction: row-reverse;
+    flex-direction: row;
+    /* to wrap the boxes */
+    flex-wrap: nowrap;  
+    flex-wrap: wrap;
+    flex-wrap: wrap-reverse;
+    /* to write flex-diection and flex-wrap in one */
+    flex-flow: columnn-reverse;
+    /* justify-content aligns flex items along the main axis. */
+    justify-content: start;
+    justify-content: end;
+    justify-content:space-around;
+    justify-content: space-between;
+    justify-content: center;
+    
+    /* justify-content aligns flex items along the cross axis. */
+    
+    align-items: flex-start;
+    align-items: flex-end;
+    align-items: baseline;
+    align-items: last baseline;
+    align-items: stretch;
+}
+.box{
+    height: 50px;
+    width: 50px;
+    border:1px solid black;
+    background-color: rgb(107, 43, 226);
+}
+#box1{
+    order:8;
+    flex-grow:1;
+    flex-basis:10px;
+    align-self: safe;
+
+}
+#box2{
+    order:5;
+    
+}
+#box3{
+    order:7;
+    
+}
+#box4{
+    order:9;
+    flex-grow:1;
+}

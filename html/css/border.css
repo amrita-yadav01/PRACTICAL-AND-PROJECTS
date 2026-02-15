@@ -1,0 +1,16 @@
+h1{
+    border-top-style: dashed;
+    border-bottom-style: dashed;
+    border-right-style: double ;
+    border-left-style: double ;
+    border-left-color: aqua;
+    border-right-color: aqua;
+    background-color: bisque;
+
+}
+p{
+    border-style: solid;
+    border-color: goldenrod;
+    padding: 5px;
+    
+}

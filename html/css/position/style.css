@@ -1,0 +1,41 @@
+#bigdiv{
+    width: 1500px;
+    height: 1500px;
+    border: solid black 1px;
+    background-color: pink;
+
+}
+
+/* position: static (default)
+
+🔹 This is the normal position of every element. */
+p{
+    position: static;
+}
+.box{
+    width: 150px;
+    height: 150px;
+    border: solid black 1px;
+    background-color: blueviolet;
+    display: inline-block;
+}
+/* ewlative position
+position: relative
+
+🔹 Element moves relative to its original position. */
+#box13{
+    position: relative;
+    top:100px;
+    left:10px;
+}
+/* 3️⃣ position: absolute
+
+🔹 Element moves relative to its nearest positioned ancestor (not static). */
+#box14{
+    position: absolute;
+
+}
+#box1{
+    position:fixed;
+
+}

@@ -1,0 +1,233 @@
+{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1033{\fonttbl{\f0\fnil\fcharset0 Calibri;}}
+{\*\generator Riched20 10.0.19041}\viewkind4\uc1 
+\pard\sa200\sl276\slmult1\f0\fs22\lang9 create table student (names varchar(10),rollno int(10),divsion varchar(2));\par
+insert into student values('priya',1234,'a');\par
+insert into student values('neha',12345,'b'); \par
+insert into student values('amrita',3456,'c');\par
+select* from student;\par
+select * from student where names="neha";\par
+\par
+alter  table student \par
+add marks int;\par
+update student set marks=85 where names='priya';\par
+update student set marks=55 where names='neha';\par
+update student set marks=34 where names='amrita';\par
+select * from student;\par
+\par
+alter table student\par
+add address varchar(10);\par
+update student set address='panvel' where names='priya';\par
+update student set address='goa' where names='neha';\par
+update student set address='dhanu' where names='amrita';\par
+select * from student;\par
+\par
+alter table student\par
+add ph_no int(10);\par
+update student set ph_no=123456789 where names='priya';\par
+update student set ph_no=789065432 where names='neha';\par
+update student set ph_no=123456542 where names='amrita';\par
+select * from student;\par
+\par
+alter table student\par
+drop column divsion;\par
+select * from student;\par
+\par
+alter table student\par
+rename to student_info;\par
+select * from student_info;\par
+\par
+alter table student_info\par
+rename column names to name;\par
+select * from student_info;\par
+\par
+delete from student_info where name='neha';\par
+select * from student_info;\par
+\par
+insert into student_info values('sapna',1234,23,'vashi',12345678);\par
+insert into student_info values('ritu',4567,56,'nerul',56563537);\par
+select * from student_info;\par
+\par
+delete from student_info where name='ritu';\par
+select * from student_info ;\par
+\par
+select distinct rollno from student_info;\par
+\par
+select * from student_info where marks>50;\par
+\par
+select * from student_info where marks<50;\par
+\par
+select rollno,marks,address from student_info;\par
+\par
+select * from student_info where address IN ('panvel','vashi');\par
+\par
+select * from student_info where address not in('panvel');\par
+\par
+SELECT * FROM student_info LIMIT 1;\par
+\par
+select name, avg(marks) as avg_marks\par
+from student_info group by name;\par
+\par
+select name,sum(marks) as sum_mark from student_info group by name;\par
+\par
+insert into student_info values('priya',1234,56,'mumbai',5678904);\par
+select name,sum(marks) as sum_mark from student_info group by name;\par
+select name ,avg(marks) as avg_marks from student_info group by name having avg(marks)>70;\par
+delete from student_info where name='amrita';\par
+select* from student_info;\par
+select name,avg(marks) as sum_mark from student_info group by name having avg(marks)>50;\par
++--------+--------+---------+\par
+| names  | rollno | divsion |\par
++--------+--------+---------+\par
+| priya  |   1234 | a       |\par
+| neha   |  12345 | b       |\par
+| amrita |   3456 | c       |\par
++--------+--------+---------+\par
++-------+--------+---------+\par
+| names | rollno | divsion |\par
++-------+--------+---------+\par
+| neha  |  12345 | b       |\par
++-------+--------+---------+\par
++--------+--------+---------+-------+\par
+| names  | rollno | divsion | marks |\par
++--------+--------+---------+-------+\par
+| priya  |   1234 | a       |    85 |\par
+| neha   |  12345 | b       |    55 |\par
+| amrita |   3456 | c       |    34 |\par
++--------+--------+---------+-------+\par
++--------+--------+---------+-------+---------+\par
+| names  | rollno | divsion | marks | address |\par
++--------+--------+---------+-------+---------+\par
+| priya  |   1234 | a       |    85 | panvel  |\par
+| neha   |  12345 | b       |    55 | goa     |\par
+| amrita |   3456 | c       |    34 | dhanu   |\par
++--------+--------+---------+-------+---------+\par
++--------+--------+---------+-------+---------+-----------+\par
+| names  | rollno | divsion | marks | address | ph_no     |\par
++--------+--------+---------+-------+---------+-----------+\par
+| priya  |   1234 | a       |    85 | panvel  | 123456789 |\par
+| neha   |  12345 | b       |    55 | goa     | 789065432 |\par
+| amrita |   3456 | c       |    34 | dhanu   | 123456542 |\par
++--------+--------+---------+-------+---------+-----------+\par
++--------+--------+-------+---------+-----------+\par
+| names  | rollno | marks | address | ph_no     |\par
++--------+--------+-------+---------+-----------+\par
+| priya  |   1234 |    85 | panvel  | 123456789 |\par
+| neha   |  12345 |    55 | goa     | 789065432 |\par
+| amrita |   3456 |    34 | dhanu   | 123456542 |\par
++--------+--------+-------+---------+-----------+\par
++--------+--------+-------+---------+-----------+\par
+| names  | rollno | marks | address | ph_no     |\par
++--------+--------+-------+---------+-----------+\par
+| priya  |   1234 |    85 | panvel  | 123456789 |\par
+| neha   |  12345 |    55 | goa     | 789065432 |\par
+| amrita |   3456 |    34 | dhanu   | 123456542 |\par
++--------+--------+-------+---------+-----------+\par
++--------+--------+-------+---------+-----------+\par
+| name   | rollno | marks | address | ph_no     |\par
++--------+--------+-------+---------+-----------+\par
+| priya  |   1234 |    85 | panvel  | 123456789 |\par
+| neha   |  12345 |    55 | goa     | 789065432 |\par
+| amrita |   3456 |    34 | dhanu   | 123456542 |\par
++--------+--------+-------+---------+-----------+\par
++--------+--------+-------+---------+-----------+\par
+| name   | rollno | marks | address | ph_no     |\par
++--------+--------+-------+---------+-----------+\par
+| priya  |   1234 |    85 | panvel  | 123456789 |\par
+| amrita |   3456 |    34 | dhanu   | 123456542 |\par
++--------+--------+-------+---------+-----------+\par
++--------+--------+-------+---------+-----------+\par
+| name   | rollno | marks | address | ph_no     |\par
++--------+--------+-------+---------+-----------+\par
+| priya  |   1234 |    85 | panvel  | 123456789 |\par
+| amrita |   3456 |    34 | dhanu   | 123456542 |\par
+| sapna  |   1234 |    23 | vashi   |  12345678 |\par
+| ritu   |   4567 |    56 | nerul   |  56563537 |\par
++--------+--------+-------+---------+-----------+\par
++--------+--------+-------+---------+-----------+\par
+| name   | rollno | marks | address | ph_no     |\par
++--------+--------+-------+---------+-----------+\par
+| priya  |   1234 |    85 | panvel  | 123456789 |\par
+| amrita |   3456 |    34 | dhanu   | 123456542 |\par
+| sapna  |   1234 |    23 | vashi   |  12345678 |\par
++--------+--------+-------+---------+-----------+\par
++--------+\par
+| rollno |\par
++--------+\par
+|   1234 |\par
+|   3456 |\par
++--------+\par
++-------+--------+-------+---------+-----------+\par
+| name  | rollno | marks | address | ph_no     |\par
++-------+--------+-------+---------+-----------+\par
+| priya |   1234 |    85 | panvel  | 123456789 |\par
++-------+--------+-------+---------+-----------+\par
++--------+--------+-------+---------+-----------+\par
+| name   | rollno | marks | address | ph_no     |\par
++--------+--------+-------+---------+-----------+\par
+| amrita |   3456 |    34 | dhanu   | 123456542 |\par
+| sapna  |   1234 |    23 | vashi   |  12345678 |\par
++--------+--------+-------+---------+-----------+\par
++--------+-------+---------+\par
+| rollno | marks | address |\par
++--------+-------+---------+\par
+|   1234 |    85 | panvel  |\par
+|   3456 |    34 | dhanu   |\par
+|   1234 |    23 | vashi   |\par
++--------+-------+---------+\par
++-------+--------+-------+---------+-----------+\par
+| name  | rollno | marks | address | ph_no     |\par
++-------+--------+-------+---------+-----------+\par
+| priya |   1234 |    85 | panvel  | 123456789 |\par
+| sapna |   1234 |    23 | vashi   |  12345678 |\par
++-------+--------+-------+---------+-----------+\par
++--------+--------+-------+---------+-----------+\par
+| name   | rollno | marks | address | ph_no     |\par
++--------+--------+-------+---------+-----------+\par
+| amrita |   3456 |    34 | dhanu   | 123456542 |\par
+| sapna  |   1234 |    23 | vashi   |  12345678 |\par
++--------+--------+-------+---------+-----------+\par
++-------+--------+-------+---------+-----------+\par
+| name  | rollno | marks | address | ph_no     |\par
++-------+--------+-------+---------+-----------+\par
+| priya |   1234 |    85 | panvel  | 123456789 |\par
++-------+--------+-------+---------+-----------+\par
++--------+-----------+\par
+| name   | avg_marks |\par
++--------+-----------+\par
+| priya  |   85.0000 |\par
+| amrita |   34.0000 |\par
+| sapna  |   23.0000 |\par
++--------+-----------+\par
++--------+----------+\par
+| name   | sum_mark |\par
++--------+----------+\par
+| priya  |       85 |\par
+| amrita |       34 |\par
+| sapna  |       23 |\par
++--------+----------+\par
++--------+----------+\par
+| name   | sum_mark |\par
++--------+----------+\par
+| priya  |      141 |\par
+| amrita |       34 |\par
+| sapna  |       23 |\par
++--------+----------+\par
++-------+-----------+\par
+| name  | avg_marks |\par
++-------+-----------+\par
+| priya |   70.5000 |\par
++-------+-----------+\par
++-------+--------+-------+---------+-----------+\par
+| name  | rollno | marks | address | ph_no     |\par
++-------+--------+-------+---------+-----------+\par
+| priya |   1234 |    85 | panvel  | 123456789 |\par
+| sapna |   1234 |    23 | vashi   |  12345678 |\par
+| priya |   1234 |    56 | mumbai  |   5678904 |\par
++-------+--------+-------+---------+-----------+\par
++-------+----------+\par
+| name  | sum_mark |\par
++-------+----------+\par
+| priya |  70.5000 |\par
++-------+----------+\par
+}
+ 
